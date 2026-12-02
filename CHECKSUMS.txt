@@ -1,0 +1,5 @@
+# SHA256 de los artefactos de la release v1.0.0
+# SHA256 of the v1.0.0 release assets
+#------------------------------------------------------------
+a83397ff0027d8cb15bd55e78ed45cef538e2e71cb0d66d4a1be91ce1307de5f  sc_raw_processing_recommended_win_lin_v1.0.0.zip
+41df8b57b0e092f4de552545a3c9cc10eb371fba67b002b470f9d0ad1c1d9f47  install_raw_processing_recommended.ps1
